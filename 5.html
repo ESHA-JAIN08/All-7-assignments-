@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Form Example</title>
+
+    <script>
+        function showMessage() {
+            document.getElementById("demo").innerHTML =
+            "Form Submitted Successfully";
+        }
+    </script>
+
+</head>
+
+<body>
+
+<h1>Student Registration Form</h1>
+
+<form>
+
+<label>Name:</label><br>
+<input type="text" placeholder="Enter Name">
+
+<br><br>
+
+<label>Email:</label><br>
+<input type="email" placeholder="Enter Email">
+
+<br><br>
+
+<label>Password:</label><br>
+<input type="password" placeholder="Enter Password">
+
+<br><br>
+
+<label>Gender:</label><br>
+
+<input type="radio" name="g"> Male
+<input type="radio" name="g"> Female
+
+<br><br>
+
+<button type="button"
+onclick="showMessage()">
+Submit
+</button>
+
+</form>
+
+<p id="demo"></p>
+
+</body>
+</html>
